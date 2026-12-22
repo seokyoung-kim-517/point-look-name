@@ -1,0 +1,6 @@
+reachy-mini[mujoco]
+mediapipe>=0.10.14
+ultralytics>=8.3
+opencv-python
+numpy
+pytest
